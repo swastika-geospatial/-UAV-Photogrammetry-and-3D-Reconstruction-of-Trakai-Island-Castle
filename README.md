@@ -144,7 +144,7 @@ The project follows an image-based reconstruction approach, converting overlappi
 ### Methodology Diagram
 
 <p align="center">
-  <img src="SCREENSHOTS/02_Photogrammetric_Methodology.png" width="1000" alt="Trakai Island Castle UAV Photogrammetry Workflow">
+  <img src="screenshots/Swastika_Metashape_Methodology.png" width="1000" alt="Trakai Island Castle UAV Photogrammetry Workflow">
 </p>
 
 ---
@@ -154,7 +154,7 @@ The project follows an image-based reconstruction approach, converting overlappi
 ### 7.1 Sparse Point Cloud
 
 <p align="center">
-  <img src="OUTPUTS/Sprase_Pointcloud.jpg" width="950" alt="Sparse Point Cloud of Trakai Island Castle">
+  <img src="outputs/Sprase_Pointcloud.jpg" width="950" alt="Sparse Point Cloud of Trakai Island Castle">
 </p>
 
 The sparse point cloud represents the initial three-dimensional reconstruction created from matched features in the aligned photographs.
@@ -162,7 +162,7 @@ The sparse point cloud represents the initial three-dimensional reconstruction c
 ### 7.2 Dense Point Cloud
 
 <p align="center">
-  <img src="OUTPUTS/Dense_Pointcloud.jpg" width="950" alt="Dense Point Cloud of Trakai Island Castle">
+  <img src="outputs/Dense_Pointcloud.jpg" width="950" alt="Dense Point Cloud of Trakai Island Castle">
 </p>
 
 The dense point cloud provides a more detailed representation of the castle and its surrounding surface.
@@ -170,7 +170,7 @@ The dense point cloud provides a more detailed representation of the castle and 
 ### 7.3 3D Mesh Reconstruction
 
 <p align="center">
-  <img src="OUTPUTS/3d_Model.jpg" width="950" alt="3D Mesh Reconstruction of Trakai Island Castle">
+  <img src="outputs/3d_Model.jpg" width="950" alt="3D Mesh Reconstruction of Trakai Island Castle">
 </p>
 
 The 3D mesh represents the reconstructed geometry of the structure and its visible surroundings.
@@ -186,7 +186,7 @@ The texture model combines reconstructed geometry with image-derived surface inf
 ### 8.1 DEM / DSM
 
 <p align="center">
-  <img src="OUTPUTS/DEM_DSM.jpg" width="950" alt="Digital Elevation and Surface Model">
+  <img src="outputs/DEM_DSM.jpg" width="950" alt="Digital Elevation and Surface Model">
 </p>
 
 Elevation products represent the height characteristics of the reconstructed surface.
@@ -194,7 +194,7 @@ Elevation products represent the height characteristics of the reconstructed sur
 ### 8.2 Digital Terrain Model
 
 <p align="center">
-  <img src="OUTPUTS/DTMpng.jpg" width="950" alt="Digital Terrain Model">
+  <img src="outputs/DTMpng.jpg" width="950" alt="Digital Terrain Model">
 </p>
 
 The DTM represents the ground surface and requires suitable ground-point classification.
@@ -202,7 +202,7 @@ The DTM represents the ground surface and requires suitable ground-point classif
 ### 8.3 Orthomosaic
 
 <p align="center">
-  <img src="OUTPUTS/Ortomosaic.jpg" width="950" alt="Trakai Island Castle UAV Orthomosaic">
+  <img src="outputs/Ortomosaic.jpg" width="950" alt="Trakai Island Castle UAV Orthomosaic">
 </p>
 
 The orthomosaic provides a georeferenced aerial image representation of the study area.
@@ -210,7 +210,7 @@ The orthomosaic provides a georeferenced aerial image representation of the stud
 ### 8.4 Slope Map
 
 <p align="center">
-  <img src="OUTPUTS/slope_map.jpg" width="950" alt="Slope Analysis">
+  <img src="outputs/slope_map.jpg" width="950" alt="Slope Analysis">
 </p>
 
 Slope analysis represents the inclination of the reconstructed terrain.
@@ -218,7 +218,7 @@ Slope analysis represents the inclination of the reconstructed terrain.
 ### 8.5 Aspect Map
 
 <p align="center">
-  <img src="OUTPUTS/Aspect.jpg" width="950" alt="Aspect Analysis">
+  <img src="outputs/Aspect.jpg" width="950" alt="Aspect Analysis">
 </p>
 
 Aspect analysis identifies the directional orientation of terrain surfaces.
@@ -226,7 +226,7 @@ Aspect analysis identifies the directional orientation of terrain surfaces.
 ### 8.6 Contour Map
 
 <p align="center">
-  <img src="OUTPUTS/Contour_Map.jpg" width="950" alt="Contour Map">
+  <img src="outputs/Contour_Map.jpg" width="950" alt="Contour Map">
 </p>
 
 Contour lines represent equal elevation values and help visualize surface variation.
@@ -234,7 +234,7 @@ Contour lines represent equal elevation values and help visualize surface variat
 ### 8.7 Hillshade
 
 <p align="center">
-  <img src="OUTPUTS/Hillshading.jpg" width="950" alt="Hillshade Visualization">
+  <img src="outputs/Hillshading.jpg" width="950" alt="Hillshade Visualization">
 </p>
 
 Hillshade provides a shaded-relief visualization of the terrain.
