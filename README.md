@@ -27,7 +27,7 @@ The project demonstrates the potential of UAV photogrammetry for digital heritag
 ### Project Preview – Trakai Island Castle
 
 <p align="center">
-  <img src="OUTPUTS/3d_Model.jpg" width="950" alt="3D Reconstruction of Trakai Island Castle">
+  <img src="outputs/3d_Model.jpg" width="950" alt="3D Reconstruction of Trakai Island Castle">
 </p>
 
 ---
